@@ -1,0 +1,13 @@
+# UiPath Studio - local, machine-specific files
+.local/
+.vs/
+*.user
+
+# Build output (packages are built by the pipeline, never committed)
+Output/
+output/
+*.nupkg
+
+# OS noise
+Thumbs.db
+desktop.ini
