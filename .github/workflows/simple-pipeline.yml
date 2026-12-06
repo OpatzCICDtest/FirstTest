@@ -20,4 +20,5 @@ permissions:
 jobs:
   uipath:
     uses: OpatzCICDtest/CICDWorkflow/.github/workflows/simple-pipeline.yml@main
+    secrets: inherit   # pass org secrets (UIPATH_APP_ID/SECRET) to the reusable workflow
 
