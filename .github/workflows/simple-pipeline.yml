@@ -1,9 +1,11 @@
 # Simple Pipeline (caller)
 # Calls the central UiPath pipeline in OpatzCICDtest/CICDWorkflow.
-# The Orchestrator folder is read from environment/env.json.
+# The Orchestrator folder is read from environment/env.json:
+#   folder set -> package goes to that folder's feed, folder empty -> tenant feed.
+# Processes are not created or updated; only the package is published.
 #
-#   push to dev           -> pack, keep package as artifact, deploy to D (development)
-#   pull request into prod -> download that same package, deploy to P (production)
+#   push to dev           -> pack, keep package as artifact, publish package to DEV
+#   pull request into prod -> download that same package, publish package to PROD
 
 name: Simple Pipeline
 
